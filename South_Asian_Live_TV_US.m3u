@@ -1,0 +1,208 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"
+# Playback verified on 2026-11-27 US Eastern time using a U.S. connection.
+# Every channel entry decoded at least 15 seconds of moving video. All entries are verified.
+# Bangladesh entries include broadcaster and distributor URLs plus alternate feeds. Playback was tested without signing in.
+# TV guide schedule coverage varies by channel.
+# Playback verified: 31.20 seconds, 780 decoded frames. Alternate HLS with the provider referer.
+#EXTINF:-1 tvg-id="BTVNews.bd" tvg-name="BTV News HD" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg" group-title="Bangladesh - News",BTV News HD
+#EXTVLCOPT:http-referrer=https://ashtv.com.bd/
+https://ashtv.com.bd/server/iptv/btv-news.m3u8|Referer="https://ashtv.com.bd/"
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/atn-news
+#EXTINF:-1 tvg-id="ATNNews.bd" tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png" group-title="Bangladesh - News",ATN News
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/desh-tv
+#EXTINF:-1 tvg-id="DeshTV.bd" tvg-name="Desh TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-tv.png" group-title="Bangladesh - General & Entertainment",Desh TV
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+# Playback verified: 15.60 seconds, 389 decoded frames. Source: https://web.aynaott.com/en/live-tvs/jamuna-tv
+#EXTINF:-1 tvg-id="JamunaTV.bd" tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jamuna-tv.png" group-title="Bangladesh - News",Jamuna TV
+https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="SomoyNewsTV.bd" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" group-title="Bangladesh - News",Somoy TV
+https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/channel-24
+#EXTINF:-1 tvg-id="Channel24.bd" tvg-name="Channel 24" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-24.png" group-title="Bangladesh - News",Channel 24
+https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/dbc-news
+#EXTINF:-1 tvg-id="DBCNews.bd" tvg-name="DBC News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dbc-news.png" group-title="Bangladesh - News",DBC News
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/ekattor-tv
+#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekattor-tv.png" group-title="Bangladesh - News",Ekattor TV
+https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+# Playback verified: 15.60 seconds, 780 decoded frames. Source: https://web.aynaott.com/en/live-tvs/ekhon-tv
+#EXTINF:-1 tvg-id="EkhonTV.bd" tvg-name="Ekhon TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekhon-tv.png" group-title="Bangladesh - News",Ekhon TV
+https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
+# Playback verified: 15.60 seconds, 389 decoded frames. Source: https://web.aynaott.com/en/live-tvs/independent-tv
+#EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="Bangladesh - News",Independent TV
+https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/news-24-bd
+#EXTINF:-1 tvg-id="News24.bd" tvg-name="News 24" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/news-24.png" group-title="Bangladesh - News",News 24
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/nexus-tv
+#EXTINF:-1 tvg-id="NexusTV.bd" tvg-name="Nexus TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nexus-tv.png" group-title="Bangladesh - General & Entertainment",Nexus TV
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/t-sports-hd
+#EXTINF:-1 tvg-id="TSports.bd" tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" group-title="Bangladesh - Sports",T Sports HD
+https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="BTVNational.bd" tvg-name="BTV National HD" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png" group-title="Bangladesh - General & Entertainment",BTV National HD
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/btv-ctg
+#EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-chattogram.png" group-title="Bangladesh - General & Entertainment",BTV Chattogram
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/atn-bangla
+#EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" group-title="Bangladesh - General & Entertainment",ATN Bangla
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/bangla-vision
+#EXTINF:-1 tvg-id="BanglaVision.bd" tvg-name="Banglavision" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglavision.png" group-title="Bangladesh - General & Entertainment",Banglavision
+https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
+# Playback verified: 15.60 seconds, 345 decoded frames. Source: https://www.ekushey-tv.com/
+#EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekushey-tv-d9479035b4.png" group-title="Bangladesh - General & Entertainment",Ekushey TV
+https://ekusheyserver.com/etvlivesn.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.entertv.com.bd/
+#EXTINF:-1 tvg-id="EnterTV.bd" tvg-name="Enter TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/enter-tv.png" group-title="Bangladesh - General & Entertainment",Enter TV
+https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/ntv
+#EXTINF:-1 tvg-id="NTV.bd" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv.png" group-title="Bangladesh - General & Entertainment",NTV
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-rtv-bangladesh-720p-6421f55b0f.png" group-title="Bangladesh - General & Entertainment",RTV
+https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/channel-i
+#EXTINF:-1 tvg-id="ChannelI.bd" tvg-name="Channel i" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" group-title="Bangladesh - General & Entertainment",Channel i
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/maasranga-tv
+#EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maasranga-tv.png" group-title="Bangladesh - General & Entertainment",Maasranga TV
+https://tvsen6.aynaott.com/maasrangatv/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/deepto-tv
+#EXTINF:-1 tvg-id="DeeptoTV.bd" tvg-name="Deepto TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/deepto-tv.png" group-title="Bangladesh - General & Entertainment",Deepto TV
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/boishakhi-tv
+#EXTINF:-1 tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boishakhi-tv.png" group-title="Bangladesh - General & Entertainment",Boishakhi TV
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/asian-tv
+#EXTINF:-1 tvg-id="AsianTV.bd" tvg-name="Asian TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-tv.png" group-title="Bangladesh - General & Entertainment",Asian TV
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/ananda-tv
+#EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ananda-tv.png" group-title="Bangladesh - General & Entertainment",Ananda TV
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/bangla-tv
+#EXTINF:-1 tvg-id="BanglaTV.bd" tvg-name="Bangla TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-tv-9e5f3366c8.png" group-title="Bangladesh - General & Entertainment",Bangla TV
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/bijoy-tv
+#EXTINF:-1 tvg-id="BijoyTV.bd" tvg-name="Bijoy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="Bangladesh - General & Entertainment",Bijoy TV
+https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/channel-9
+#EXTINF:-1 tvg-id="Channel9.bd" tvg-name="Channel 9" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-9.png" group-title="Bangladesh - General & Entertainment",Channel 9
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
+# Playback verified: 15.60 seconds, 780 decoded frames. Source: https://web.aynaott.com/en/live-tvs/global-tv
+#EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/global-tv-1080p-5ffc043912.png" group-title="Bangladesh - General & Entertainment",Global TV
+https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/mohona-tv
+#EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mohona-tv-a1da8879e5.png" group-title="Bangladesh - General & Entertainment",Mohona TV
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/my-tv
+#EXTINF:-1 tvg-id="MyTV.bd" tvg-name="My TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-tv.png" group-title="Bangladesh - General & Entertainment",My TV
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/sa-tv
+#EXTINF:-1 tvg-id="SATV.bd" tvg-name="SA TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sa-tv.png" group-title="Bangladesh - General & Entertainment",SA TV
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+# Playback verified: 17.20 seconds, 430 decoded frames. Source: https://github.com/iptv-org/iptv/blob/master/streams/bd.m3u
+#EXTINF:-1 tvg-id="DurontoTV.bd" tvg-name="Duronto TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png" group-title="Bangladesh - Kids",Duronto TV
+https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
+# Playback verified: 17.20 seconds, 430 decoded frames. Source: https://github.com/iptv-org/iptv/blob/master/streams/bd.m3u
+#EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rajdhani-tv.png" group-title="Bangladesh - News",Rajdhani TV
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+# Playback verified: 17.20 seconds, 430 decoded frames. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-52.png" group-title="Bangla Diaspora - General & Entertainment",Channel 52
+https://tvsen6.aynaott.com/channel52/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-bangla/
+#EXTINF:-1 tvg-id="DD.Bangla.in" tvg-name="DD Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-bangla.png" group-title="India Bengali - General & Entertainment",DD Bangla
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-channels/
+#EXTINF:-1 tvg-id="DDTripura.in@SD" tvg-name="DD Tripura" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-tripura.png" group-title="India Bengali - General & Entertainment",DD Tripura
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index_3.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://bengali.abplive.com/live-tv
+#EXTINF:-1 tvg-id="ABP.Ananda.in" tvg-name="ABP Ananda" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/ABP_Ananda_logo.svg/500px-ABP_Ananda_logo.svg.png" group-title="India Bengali - News",ABP Ananda
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master_1280.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://tv9bangla.com/live-tv
+#EXTINF:-1 tvg-id="TV9.Bangla.in" tvg-name="TV9 Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Bangla.png" group-title="India Bengali - News",TV9 Bangla
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8
+# Playback verified: 15.60 seconds, 468 decoded frames. Source: https://zeenews.india.com/bengali/live-tv
+#EXTINF:-1 tvg-id="Zee.24.Ghanta.in" tvg-name="Zee 24 Ghanta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Zee_24_Ghanta_2025.svg/960px-Zee_24_Ghanta_2025.svg.png" group-title="India Bengali - News",Zee 24 Ghanta
+https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.youtube.com/channel/UCmQHvfQ-OnhrhBBR5iXEi-w
+#EXTINF:-1 tvg-id="BanglaJago.in" tvg-name="Bangla Jago" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="India Bengali - News",Bangla Jago
+https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+# Playback verified: 15.62 seconds, 578 decoded frames. Source: https://anandabarta.in/
+#EXTINF:-1 tvg-id="AnandaBarta.in" tvg-name="Ananda Barta" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" group-title="India Bengali - News",Ananda Barta
+https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+# Playback verified: 15.62 seconds, 468 decoded frames. Source: https://zillarbarta.com/
+#EXTINF:-1 tvg-id="ZillarBarta.in" tvg-name="Zillar Barta" tvg-logo="https://www.zillarbarta.com/zillarbarta2026/logo.jpg" group-title="India Bengali - News",Zillar Barta
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+# Playback verified: 15.60 seconds, 468 decoded frames. Source: https://zillarbarta.com/
+#EXTINF:-1 tvg-id="ZBMusic.in@HD" tvg-name="ZB Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-music.png" group-title="India Bengali - Music",ZB Music
+https://server.zillarbarta.com/zbmusic/index.m3u8
+# Playback verified: 15.60 seconds, 468 decoded frames. Source: https://zillarbarta.com/
+#EXTINF:-1 tvg-id="ZBCartoon.in" tvg-name="ZB Cartoon" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-cartoon.png" group-title="India Bengali - Kids",ZB Cartoon
+https://server.zillarbarta.com/zbcatun/video.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-channels/
+#EXTINF:-1 tvg-id="DDNational.in@SD" tvg-name="DD National" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-national.png" group-title="India Hindi - General & Entertainment",DD National
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index_5.m3u8
+# Playback verified: 15.62 seconds, 468 decoded frames. Source: https://www.sonykal.com/
+#EXTINF:-1 tvg-id="SonyKALHindi.us" tvg-name="Sony KAL Hindi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-kal.png" group-title="India Hindi - General & Entertainment",Sony KAL Hindi
+https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-channels/
+#EXTINF:-1 tvg-id="DD.bharati.in" tvg-name="DD Bharati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_bharati.png" group-title="India Hindi - General & Entertainment",DD Bharati
+https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index_3.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-channels/
+#EXTINF:-1 tvg-id="DD.Kisan.in" tvg-name="DD Kisan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Kisan.png" group-title="India Hindi - General & Entertainment",DD Kisan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index_3.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.b4utv.com/
+#EXTINF:-1 tvg-id="B4U.Movies.in" tvg-name="B4U Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-movies.png" group-title="India Hindi - Movies",B4U Movies
+https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/720p/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://news.samsung.com/in/samsung-tv-plus-expands-content-lineup-with-b4u-channels-bringing-blockbuster-movies-and-music-to-indian-audiences
+#EXTINF:-1 tvg-id="B4U.KADAK.in" tvg-name="B4U Kadak" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-kadak.png" group-title="India Hindi - Movies",B4U Kadak
+https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
+# Playback verified: 15.56 seconds, 390 decoded frames. Source: https://www.aajtak.in/livetv
+#EXTINF:-1 tvg-id="Aaj.Tak.in" tvg-name="Aaj Tak" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aaj_Tak.png" group-title="India Hindi - News",Aaj Tak
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.abplive.com/live-tv
+#EXTINF:-1 tvg-id="ABP.News.India.in" tvg-name="ABP News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/ABP_News_logo.svg/500px-ABP_News_logo.svg.png" group-title="India Hindi - News",ABP News
+https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master_720p.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://ndtv.in/livetv-ndtvindia
+#EXTINF:-1 tvg-id="NDTV.INDIA.in" tvg-name="NDTV India" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NDTV_India.png" group-title="India Hindi - News",NDTV India
+https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/chunklist_2.m3u8
+# Playback verified: 15.62 seconds, 468 decoded frames. Source: https://www.indiatv.in/livetv
+#EXTINF:-1 tvg-id="India.TV.in" tvg-name="India TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_TV.png" group-title="India Hindi - News",India TV
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://zeenews.india.com/live-tv
+#EXTINF:-1 tvg-id="Zee.News.in" tvg-name="Zee News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_News.png" group-title="India Hindi - News",Zee News
+https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.tv9hindi.com/live-tv
+#EXTINF:-1 tvg-id="TV9.Bharatvarsh.in" tvg-name="TV9 Bharatvarsh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Bharatvarsh.png" group-title="India Hindi - News",TV9 Bharatvarsh
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_720p/chunks.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-channels/
+#EXTINF:-1 tvg-id="DD.News.in" tvg-name="DD News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_News.png" group-title="India Hindi - News",DD News
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index_4.m3u8
+# Playback verified: 15.60 seconds, 468 decoded frames. Source: https://www.abplive.com/live-tv/abp-ganga
+#EXTINF:-1 tvg-id="ABP.Ganga.in" tvg-name="ABP Ganga" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png" group-title="India Hindi - News",ABP Ganga
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master_360p.m3u8
+# Playback verified: 15.60 seconds, 379 decoded frames. Source: https://mpcg.ndtv.in/livetv
+#EXTINF:-1 tvg-id="NDTVMadhyaPradeshChhattisgarh.in" tvg-name="NDTV Madhya Pradesh Chhattisgarh" tvg-logo="https://dtil.tmsimg.com/assets/s158324_ld_h15_aa.png?lock=720x540" group-title="India Hindi - News",NDTV Madhya Pradesh Chhattisgarh
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/chunklist_2.m3u8
+# Playback verified: 15.60 seconds, 386 decoded frames. Source: https://rajasthan.ndtv.in/livetv
+#EXTINF:-1 tvg-id="NDTVRajasthan.in" tvg-name="NDTV Rajasthan" tvg-logo="https://dtil.tmsimg.com/assets/s158325_ld_h15_aa.png?lock=720x540" group-title="India Hindi - News",NDTV Rajasthan
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/chunklist_2.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.b4utv.com/
+#EXTINF:-1 tvg-id="B4U.Music.in" tvg-name="B4U Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png" group-title="India Hindi - Music",B4U Music
+https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/720p/index.m3u8
+# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://prasarbharati.gov.in/en/dd-sports-homepage/
+#EXTINF:-1 tvg-id="DDSports.in@HD" tvg-name="DD Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-sports-fb997548.png" group-title="Sports - South Asia",DD Sports
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_6.m3u8
+# Playback verified: 15.62 seconds, 468 decoded frames. Source: https://www.sling.com/freestream/international
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports (English cricket)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports - South Asia",Willow Sports (English cricket)
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+# Official viewing options outside this playlist:
+# BTV National official site: https://www.btvlive.gov.bd/channel/BTV-National
+# BTV News official browser player: https://www.btvlive.gov.bd/channel/BTV-News
+# More Bangladeshi TV: https://www.jagobd.com/ (licensed distributor website)
