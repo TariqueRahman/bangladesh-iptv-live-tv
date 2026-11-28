@@ -1,6 +1,6 @@
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz,https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"
-# Playback verified on 2026-11-27 US Eastern time using a U.S. connection.
-# Every channel entry decoded at least 15 seconds of moving video. All entries are verified.
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml,https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz" url-tvg="https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml,https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
+# Streams passed playback tests on November 27 or November 28, 2026, Eastern time.
+# Additions passed at least 15 seconds of decoded video without custom HTTP headers.
 # Bangladesh entries include broadcaster and distributor URLs plus alternate feeds. Playback was tested without signing in.
 # TV guide schedule coverage varies by channel.
 # BTV News HD verified on 2026-11-28 with the direct HLS URL and default HTTP headers.
@@ -57,9 +57,6 @@ https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
 # Playback verified: 15.60 seconds, 345 decoded frames. Source: https://www.ekushey-tv.com/
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekushey-tv-d9479035b4.png" group-title="Bangladesh - General & Entertainment",Ekushey TV
 https://ekusheyserver.com/etvlivesn.m3u8
-# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.entertv.com.bd/
-#EXTINF:-1 tvg-id="EnterTV.bd" tvg-name="Enter TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/enter-tv.png" group-title="Bangladesh - General & Entertainment",Enter TV
-https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
 # Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/ntv
 #EXTINF:-1 tvg-id="NTV.bd" tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv.png" group-title="Bangladesh - General & Entertainment",NTV
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
@@ -90,9 +87,9 @@ https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
 # Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/bijoy-tv
 #EXTINF:-1 tvg-id="BijoyTV.bd" tvg-name="Bijoy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" group-title="Bangladesh - General & Entertainment",Bijoy TV
 https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
-# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/channel-9
+# Alternate feed playback verified on 2026-11-28 for 15.52 seconds.
 #EXTINF:-1 tvg-id="Channel9.bd" tvg-name="Channel 9" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-9.png" group-title="Bangladesh - General & Entertainment",Channel 9
-https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
+https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 # Playback verified: 15.60 seconds, 780 decoded frames. Source: https://web.aynaott.com/en/live-tvs/global-tv
 #EXTINF:-1 tvg-id="GlobalTV.bd" tvg-name="Global TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/global-tv-1080p-5ffc043912.png" group-title="Bangladesh - General & Entertainment",Global TV
 https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
@@ -135,9 +132,6 @@ https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 # Playback verified: 15.62 seconds, 578 decoded frames. Source: https://anandabarta.in/
 #EXTINF:-1 tvg-id="AnandaBarta.in" tvg-name="Ananda Barta" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" group-title="India Bengali - News",Ananda Barta
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-# Playback verified: 15.62 seconds, 468 decoded frames. Source: https://zillarbarta.com/
-#EXTINF:-1 tvg-id="ZillarBarta.in" tvg-name="Zillar Barta" tvg-logo="https://www.zillarbarta.com/zillarbarta2026/logo.jpg" group-title="India Bengali - News",Zillar Barta
-https://server.zillarbarta.com/zillarbarta/index.m3u8
 # Playback verified: 15.60 seconds, 468 decoded frames. Source: https://zillarbarta.com/
 #EXTINF:-1 tvg-id="ZBMusic.in@HD" tvg-name="ZB Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-music.png" group-title="India Bengali - Music",ZB Music
 https://server.zillarbarta.com/zbmusic/index.m3u8
@@ -159,9 +153,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/in
 # Playback verified: 15.60 seconds, 390 decoded frames. Source: https://www.b4utv.com/
 #EXTINF:-1 tvg-id="B4U.Movies.in" tvg-name="B4U Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-movies.png" group-title="India Hindi - Movies",B4U Movies
 https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/720p/index.m3u8
-# Playback verified: 15.60 seconds, 390 decoded frames. Source: https://news.samsung.com/in/samsung-tv-plus-expands-content-lineup-with-b4u-channels-bringing-blockbuster-movies-and-music-to-indian-audiences
+# Alternate feed playback verified on 2026-11-28 for 15.52 seconds.
 #EXTINF:-1 tvg-id="B4U.KADAK.in" tvg-name="B4U Kadak" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-kadak.png" group-title="India Hindi - Movies",B4U Kadak
-https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
+https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
 # Playback verified: 15.56 seconds, 390 decoded frames. Source: https://www.aajtak.in/livetv
 #EXTINF:-1 tvg-id="Aaj.Tak.in" tvg-name="Aaj Tak" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aaj_Tak.png" group-title="India Hindi - News",Aaj Tak
 https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
@@ -201,6 +195,240 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/in
 # Playback verified: 15.62 seconds, 468 decoded frames. Source: https://www.sling.com/freestream/international
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports (English cricket)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports - South Asia",Willow Sports (English cricket)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="GSeriesDrama.bd" tvg-name="G Series Drama" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-series-drama.png" group-title="Bangladesh - General & Entertainment",G Series Drama
+https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://pastecode.dev/s/jyvnvyjc
+#EXTINF:-1 tvg-id="songsodtv.bd" tvg-name="Sangsad Television" tvg-logo="https://i.postimg.cc/gkqbwMrD/songsod.png" group-title="Bangladesh - Public Affairs",Sangsad Television
+https://drk6xq0vhn.gpcdn.net/hls/sangsad_tv_720/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="DesheBidesheTV.ca" tvg-name="DesheBideshe TV" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="Bangla Diaspora - General & Entertainment",DesheBideshe TV
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="DoyelTV.ca" tvg-name="Doyel TV" tvg-logo="https://i.imgur.com/8pR8Q4J.png" group-title="Bangla Diaspora - General & Entertainment",Doyel TV
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" group-title="India Bengali - General & Entertainment",Aakaash Aath
+https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="FriendsTV.in" tvg-name="Friends TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png" group-title="India Bengali - General & Entertainment",Friends TV
+https://server.playontv.in/friendstv/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="KTVBangla.in" tvg-name="KTV Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png" group-title="India Bengali - General & Entertainment",KTV Bangla
+https://stream.ottlive.co.in/ktvbangla/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="R.Plus.in" tvg-name="R Plus" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="India Bengali - General & Entertainment",R Plus
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="RPlusGold.in@SD" tvg-name="R Plus Gold" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="India Bengali - General & Entertainment",R Plus Gold
+https://stream.ottlive.co.in/rplusgold/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="RupasiBangla.in@SD" tvg-name="Rupasi Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ruposhi-bangla.png" group-title="India Bengali - General & Entertainment",Rupasi Bangla
+https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="Sristi.TV.in" tvg-name="Sristi TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sristi_TV.png" group-title="India Bengali - General & Entertainment",Sristi TV
+https://stream.ottlive.co.in/sristitv/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="UBangla.in" tvg-name="U Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png" group-title="India Bengali - General & Entertainment",U Bangla
+https://stream.ottlive.co.in/ubangla/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" group-title="India Bengali - General & Entertainment",Zee Bangla
+https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="ZodiakTV.in" tvg-name="Zodiak TV" tvg-logo="https://i.imgur.com/gE166hZ.jpeg" group-title="India Bengali - General & Entertainment",Zodiak TV
+https://ranacable.duckdns.org/ZodiakTv/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+#EXTINF:-1 tvg-id="JalshaMovies.in@SD" tvg-name="Jalsha Movies" tvg-logo="https://i.imgur.com/25eWjX2.png" group-title="India Bengali - Movies",Jalsha Movies
+https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-name="Dhoom Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhoom-music-576p-ba62bd030a.png" group-title="India Bengali - Music",Dhoom Music
+https://fta.ektv.in/live/378/master.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="AKDCalcuttaNews.in" tvg-name="AKD Calcutta News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="India Bengali - News",AKD Calcutta News
+https://live.legitpro.co.in/cnnnews/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="BHI.Channel.in" tvg-name="BHI Channel" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" group-title="India Bengali - News",BHI Channel
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="HighNews.in" tvg-name="High News" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="India Bengali - News",High News
+https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="Kolkata.TV.in" tvg-name="Kolkata TV" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" group-title="India Bengali - News",Kolkata TV
+https://cdn.ottlive.co.in/kolkatatv/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="OnkarNews.in" tvg-name="Onkar News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png" group-title="India Bengali - News",Onkar News
+https://stream.ottlive.co.in/onkarnews/index.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/ben.m3u
+#EXTINF:-1 tvg-id="TaraTV.in" tvg-name="Tara TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png" group-title="India Bengali - News",Tara TV
+https://stream.ottlive.co.in/taratv/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="AnjanTV.in@SD" tvg-name="Anjan TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/anjan-tv.png" group-title="India Hindi - General & Entertainment",Anjan TV
+https://cdn.pishow.tv/ott/live/993/993_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="ColorsMENA.in" tvg-name="Colors MENA" tvg-logo="https://i.imgur.com/LjNFTdC.png" group-title="India Hindi - General & Entertainment",Colors MENA
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b896000.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-name="Dangal TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",Dangal TV
+https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_480p/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="DDArunPrabha.in@SD" tvg-name="DD Arun Prabha" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_ARUNPRABHA/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",DD Arun Prabha
+https://cdn.pishow.tv/ott/live/32/32_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-name="DD Himachal Pradesh" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-himachal-pradesh.png" group-title="India Hindi - General & Entertainment",DD Himachal Pradesh
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index_3.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="DDJharkhand.in@SD" tvg-name="DD Jharkhand" tvg-logo="https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png?lock=720x540" group-title="India Hindi - General & Entertainment",DD Jharkhand
+https://cdn.pishow.tv/ott/live/1617/1617_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DDKashir.in@SD" tvg-name="DD Kashir" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-kashir.png" group-title="India Hindi - General & Entertainment",DD Kashir
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index_3.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DDManipur.in@SD" tvg-name="DD Manipur" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-manipur.png" group-title="India Hindi - General & Entertainment",DD Manipur
+https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index_3.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="DDRajasthan.in@SD" tvg-name="DD Rajasthan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_RAJASTHAN/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",DD Rajasthan
+https://cdn.pishow.tv/ott/live/34/34_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DD.urdu.in" tvg-name="DD Urdu" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-urdu.png" group-title="India Hindi - General & Entertainment",DD Urdu
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index_3.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="DDUttarPradesh.in@SD" tvg-name="DD Uttar Pradesh" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-uttar-pradesh.png" group-title="India Hindi - General & Entertainment",DD Uttar Pradesh
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/index_3.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Disha.tv.in" tvg-name="Disha TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Disha_tv.png" group-title="India Hindi - General & Entertainment",Disha TV
+https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="E24.in" tvg-name="E 24" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",E 24
+https://fta.ektv.in/live/159/159_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="EpicBharat.in@SD" tvg-name="Epic Bharat" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BW6T.png?lock=720x540" group-title="India Hindi - General & Entertainment",Epic Bharat
+https://fta.ektv.in/live/471/471_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Jan.TV.in" tvg-name="Jan TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JAN_TV/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",Jan TV
+https://d1msejlow1t3l4.cloudfront.net/fta/jantv/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="MHOneDilSe.in@SD" tvg-name="MH One Dil Se" tvg-logo="https://dilse.mhone.in/wp-content/uploads/2022/02/MH-ONE-dil-se-LOGO-white-copy.png" group-title="India Hindi - General & Entertainment",MH One Dil Se
+https://streams.tangotv.in/MHONEDILSE/ORIGIN/index.m3u8
+# Playback verified on 2026-11-28: 15.48 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="QTV.in" tvg-name="Q TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/q-tv.png" group-title="India Hindi - General & Entertainment",Q TV
+https://fta.ektv.in/live/25/25_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="SarvDharmSangam.in" tvg-name="Sarv Dharm Sangam" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM/images/LOGO_HD/image.png" group-title="India Hindi - General & Entertainment",Sarv Dharm Sangam
+https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Tehzeeb.TV.in" tvg-name="Tehzeeb TV" tvg-logo="https://i.imgur.com/PCVOdup.png" group-title="India Hindi - General & Entertainment",Tehzeeb TV
+https://cdn.pishow.tv/ott/live/239/239_1.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="TV.100.in" tvg-name="TV 100" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_100.png" group-title="India Hindi - General & Entertainment",TV 100
+https://fta.ektv.in/live/310/310_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="GreenGoldTV.in@India" tvg-name="Green Gold TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/green-gold-tv.png" group-title="India Hindi - Kids",Green Gold TV
+https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="goldmines.movies.2.in" tvg-name="Goldmines Movies 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-movies.png" group-title="India Hindi - Movies",Goldmines Movies 2
+https://cdn.pishow.tv/ott/live/1460/1460_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="ShemarooJosh.in@SD" tvg-name="Shemaroo Josh" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540" group-title="India Hindi - Movies",Shemaroo Josh
+https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" tvg-logo="https://i.imgur.com/RQhorAG.png" group-title="India Hindi - Movies",Shubh Cinema TV
+https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_6.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-name="Zee Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" group-title="India Hindi - Movies",Zee Cinema
+https://j6nfugukcl.gpcdn.net/tile_5/360p.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-name="Balle Balle" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="India Hindi - Music",Balle Balle
+https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
+# Playback verified on 2026-11-28: 15.44 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Aaj.Ki.Khabar.in" tvg-name="Aaj Ki Khabar" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png" group-title="India Hindi - News",Aaj Ki Khabar
+https://stream.ottlive.co.in/aajkikhabar/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="APN.in@SD" tvg-name="APN" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="India Hindi - News",APN
+https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/chunks.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="DNN.in" tvg-name="DNN" tvg-logo="https://i.imgur.com/H5Kd0k6.png" group-title="India Hindi - News",DNN
+https://fta.ektv.in/live/592/592_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="First.India.News.in" tvg-name="First India News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" group-title="India Hindi - News",First India News
+https://fta.ektv.in/live/596/596_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Hindi.Khabar.in" tvg-name="Hindi Khabar" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HINDI_KHABAR/images/LOGO_HD/image.png" group-title="India Hindi - News",Hindi Khabar
+https://livingindiaottlive.akamaized.net/hindikhabar/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="India.Daily.Live.in" tvg-name="India Daily Live" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Daily_24x7.png" group-title="India Hindi - News",India Daily Live
+https://indiadaily.ottlive.co.in/indiadailylive/tracks-v3a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="India.News.Haryana.in" tvg-name="India News Haryana" tvg-logo="https://dtil.tmsimg.com/assets/s143192_ld_h15_aa.png?lock=720x540" group-title="India Hindi - News",India News Haryana
+https://fta.ektv.in/live/590/590_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="India.News.Rajasthan.in" tvg-name="India News Rajasthan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Rajasthan.png" group-title="India Hindi - News",India News Rajasthan
+https://fta.ektv.in/live/601/601_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="IndiaNewsUttarPradesh.in" tvg-name="India News Uttar Pradesh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_UP.png" group-title="India Hindi - News",India News Uttar Pradesh
+https://fta.ektv.in/live/304/master.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="JantantraTV.in" tvg-name="Jantantra TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png" group-title="India Hindi - News",Jantantra TV
+https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Kadak.in" tvg-name="Kadak" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="India Hindi - News",Kadak
+https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/Kadak_NW18_MOB-audio_98835_hin=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/Zaman-Topu/Ip-tv-Collection
+#EXTINF:-1 tvg-id="NE.News.in" tvg-name="NE News" tvg-logo="https://i.imgur.com/L5GeJFb.png" group-title="India Hindi - News",NE News
+https://mumt05.tangotv.in/87NeALx2NENEWS/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="NewsDaily24.in" tvg-name="News Daily 24" tvg-logo="https://i.imgur.com/lT8rihP.png" group-title="India Hindi - News",News Daily 24
+https://fta.ektv.in/live/316/316_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="News.India.24x7.in" tvg-name="News India 24x7" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002N1TXH.png?lock=720x540" group-title="India Hindi - News",News India 24x7
+https://cdn.pishow.tv/ott/live/273/273_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="NEWS18.BIHAR.JHARKHAND.in" tvg-name="News18 Bihar Jharkhand" tvg-logo="https://i.imgur.com/FQ3zDZE.png" group-title="India Hindi - News",News18 Bihar Jharkhand
+https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/News18_Bihar_Jharkhand_NW18_MOB-audio_98835_hin=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="News18DelhiNCRJK.in" tvg-name="News18 Delhi NCR JK" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png" group-title="India Hindi - News",News18 Delhi NCR JK
+https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/News18_JKLH_NW18_MOB-audio_98835_mal=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="News.18.India.in" tvg-name="News18 India" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_INDIA/images/LOGO_HD/image.png" group-title="India Hindi - News",News18 India
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/News18_India_NW18_MOB-audio_98835_hin=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="News18PunjabHaryanaHimachal.in" tvg-name="News18 Punjab/Haryana/Himachal" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png" group-title="India Hindi - News",News18 Punjab/Haryana/Himachal
+https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/News18_Punjab_Haryana_HP_NW18_MOB-audio_98835_hin=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="News18.RAJASTHAN.in" tvg-name="News18 Rajasthan" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN/images/LOGO_HD/image.png" group-title="India Hindi - News",News18 Rajasthan
+https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/News18_Rajasthan_NW18_MOB-audio_98835_hin=98800-video=658800.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="SamacharPlus24x7.in" tvg-name="Samachar Plus 24x7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_Plus.png" group-title="India Hindi - News",Samachar Plus 24x7
+https://fta.ektv.in/live/589/589_0_aac.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Surya.Samachar.in" tvg-name="Surya Samachar" tvg-logo="https://i.imgur.com/vxs1kRB.png" group-title="India Hindi - News",Surya Samachar
+https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Swadesh.News.in" tvg-name="Swadesh News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png" group-title="India Hindi - News",Swadesh News
+https://cdn.pishow.tv/ott/live/465/465_1.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="SwarajExpressSMBC.in" tvg-name="Swaraj Express SMBC" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SMBC_TV.png" group-title="India Hindi - News",Swaraj Express SMBC
+https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/chunks.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="Times.Now.Navbharat.in" tvg-name="Times Now Navbharat" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD/images/LOGO_HD/image.png" group-title="India Hindi - News",Times Now Navbharat
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index_4.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="TV27.News.in" tvg-name="TV27 News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" group-title="India Hindi - News",TV27 News
+https://stream.ottlive.co.in/tv27/tracks-v2a1/mono.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://iptv-org.github.io/iptv/languages/hin.m3u
+#EXTINF:-1 tvg-id="TVNNews.in" tvg-name="TVN News" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg" group-title="India Hindi - News",TVN News
+https://cdn.pishow.tv/ott/live/10010/10010_1.m3u8
+# Playback verified on 2026-11-28: 15.50 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="StarSports1Hindi.in@HD" tvg-name="Star Sports 1 Hindi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" group-title="India Hindi - Sports",Star Sports 1 Hindi
+https://starsportshindiii.pages.dev/index.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://pastecode.dev/s/jyvnvyjc
+#EXTINF:-1 tvg-id="cricketgold.in" tvg-name="Cricket Gold" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cricket-gold.png" group-title="Sports - South Asia",Cricket Gold
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/tracks-v1a1/mono.ts.m3u8
+# Playback verified on 2026-11-28: 15.52 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="EpicKidsDigital.us" tvg-name="Epic Kids Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epic-kids-digital.png" group-title="Family - Kids",Epic Kids Digital
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+# Playback verified on 2026-11-28: 15.48 seconds. Source: https://github.com/saeidrahmanbd/BDIX-IPTV
+#EXTINF:-1 tvg-id="PowerkidsKartoonChannel.us" tvg-name="Powerkids Kartoon Channel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powerkids-kartoon-channel.png" group-title="Family - Kids",Powerkids Kartoon Channel
+https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j2qrmdlg5y7lg/powerkids.m3u8
 # Official viewing options outside this playlist:
 # BTV National official site: https://www.btvlive.gov.bd/channel/BTV-National
 # BTV News official browser player: https://www.btvlive.gov.bd/channel/BTV-News
