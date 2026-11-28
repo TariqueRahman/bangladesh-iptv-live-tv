@@ -1,5 +1,5 @@
 # bangladesh-iptv-live-tv
-Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. Includes playback-tested streams, channel logos, and TV guide links.
+Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. The playlist contains 142 playback-tested channels, including 37 from Bangladesh and 11 Bangladeshi news channels. Entries include channel logos and are grouped by region and category.
 
 ## Add the playlist in TubPlayer
 
@@ -14,17 +14,24 @@ https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/Sou
 
 **BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National HD is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
 
+If you already added the playlist, refresh it in TubPlayer to pick up the new lineup and the BTV News HD fix. The playlist URL stays the same.
+
 ## Optional TV guide
 
 If schedules do not appear automatically, open **Add EPG Source** in TubPlayer and add the XMLTV sources you want to use.
 
-- [Supplemental Bangladesh guide](https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml) for ATN Bangla, Banglavision, Channel i, and RTV. This is a snapshot. The last listings end November 28 for RTV, November 30 for Channel i, and December 4 for ATN Bangla and Banglavision, in U.S. Eastern time.
+- [Supplemental Bangladesh guide](https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml) for ATN Bangla, Banglavision, BTV National HD, Channel i, Maasranga TV, and RTV. This is a snapshot with listings ending between November 28 and December 5, 2026, depending on the channel. Times are based on U.S. Eastern time for those end dates.
 - [Bangladesh and selected international channels](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml)
 - [India guide 1](https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz)
 - [India guide 4](https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz)
 
-Guide coverage varies by channel. Stream playback was tested from a U.S. connection. Playback inside TubPlayer is still untested. If TubPlayer still shows its cached BTV News HD entry, refresh the playlist. You can also watch through the [official BTV News web player](https://www.btvlive.gov.bd/channel/BTV-News).
+On November 28, 2026, the linked guide sources had upcoming listings for 79 playlist channels. BTV News HD and T Sports HD had no matching schedule. External guides can change independently of the playlist.
 
+## Playback checks
+
+Streams were tested from a U.S. connection. Each new channel passed at least 15 seconds of video playback without custom HTTP headers. BTV News HD passed on the replacement stream URL. The checks used FFmpeg, so your TV may behave differently. The [official BTV News web player](https://www.btvlive.gov.bd/channel/BTV-News) is also available.
+
+The playlist has five sports channels and five kids channels across all regions. T Sports HD and Duronto TV are the Bangladeshi entries in those groups.
 
 ## Copyright and rights inquiries
 
