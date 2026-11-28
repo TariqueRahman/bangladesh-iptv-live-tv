@@ -20,6 +20,14 @@
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-rtv-bangladesh-720p-6421f55b0f.png" />
     <url>https://rtvonline.com/entertainment/rtv/418337</url>
   </channel>
+  <channel id="BTVNational.bd">
+    <display-name>BTV National</display-name>
+    <url>https://github.com/saeidrahmanbd/BDIX-IPTV</url>
+  </channel>
+  <channel id="MaasrangaTV.bd">
+    <display-name>Maasranga TV</display-name>
+    <url>https://github.com/saeidrahmanbd/BDIX-IPTV</url>
+  </channel>
   <programme channel="ATNBangla.bd" start="20261127050000 +0000" stop="20261127053000 +0000">
     <title lang="en">ATN Bangla News</title>
   </programme>
@@ -2113,5 +2121,662 @@
   </programme>
   <programme channel="RTV.bd" start="20261128181500 +0000" stop="20261128190000 +0000">
     <title lang="bn">মনের কথা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128043000 +0000" stop="20261128050500 +0000">
+    <title>পবিত্র কোরআন শিক্ষার আসর</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128050500 +0000" stop="20261128053000 +0000">
+    <title>সুখি পরিবার</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128053000 +0000" stop="20261128055500 +0000">
+    <title>বিজ্ঞানভিত্তিক কুইজ অনুষ্ঠান-বিজ্ঞান: সাধারণ ও অসাধারণ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128060000 +0000" stop="20261128062000 +0000">
+    <title>রান্না বিষয়ক অনুষ্ঠান: আমাদের রসুই ঘর</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128062000 +0000" stop="20261128064500 +0000">
+    <title>পরিবেশ বিষয়ক অনুষ্ঠান: আমার পৃথিবী</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128064500 +0000" stop="20261128071000 +0000">
+    <title>পরিবেশ বিষয়ক অনুষ্ঠান: প্রকৃতি ও পরিবেশ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128071000 +0000" stop="20261128073500 +0000">
+    <title>হামদ ও নাত</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128073500 +0000" stop="20261128075500 +0000">
+    <title>ইসলামী স্থাপত্যকলা নিয়ে অনুষ্ঠান: বাংলার মসজিদ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128080000 +0000" stop="20261128083000 +0000">
+    <title>দুপুরের খবর</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128083000 +0000" stop="20261128105500 +0000">
+    <title>পূর্ণদৈর্ঘ্য বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128110000 +0000" stop="20261128113500 +0000">
+    <title>পাপেট শো: মনের কথা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128113500 +0000" stop="20261128121200 +0000">
+    <title>নজরুল সঙ্গীতের অনুষ্ঠান: দোলনচাঁপা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128121200 +0000" stop="20261128123000 +0000">
+    <title>মাগরিবের আযান</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128123000 +0000" stop="20261128125500 +0000">
+    <title>কৃষি বিষয়ক অনুষ্ঠান: মাটি ও মানুষ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128130000 +0000" stop="20261128134500 +0000">
+    <title>প্রবাসীদের জন্য ভাষা শিক্ষার অনুষ্ঠান</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128140000 +0000" stop="20261128145000 +0000">
+    <title>রাত ৮ টার সংবাদ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128150000 +0000" stop="20261128155500 +0000">
+    <title>ব্যান্ড সংগীতের অনুষ্ঠান: রক এন্ড রোলস</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128160000 +0000" stop="20261128163000 +0000">
+    <title>নৃত্য বিষয়ক অনুষ্ঠান: নৃত্যের তালে তালে</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128163000 +0000" stop="20261128170000 +0000">
+    <title>প্রামাণ্য অনুষ্ঠান: আমার বাংলাদেশ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261128170000 +0000" stop="20261128180000 +0000">
+    <title>সংগীতানুষ্ঠান: দ্যা মিউজিক লিজেন্ডস</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129020000 +0000" stop="20261129024500 +0000">
+    <title>সরাসরি সংগীতানুষ্ঠান: আজকের সকাল</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129032500 +0000" stop="20261129035000 +0000">
+    <title>কৃষি ভিত্তিক অনুষ্ঠান: কৃষি ও খামারির কথা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129043500 +0000" stop="20261129050500 +0000">
+    <title>শিশু-কিশোরদের অংশগ্রহণে নৃত্য বিষয়ক অনুষ্ঠান: নূপুরের ছন্দে</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129053000 +0000" stop="20261129055500 +0000">
+    <title>মুক্তিযুদ্ধ বিষয়ক অনুষ্ঠান: আমাদের মুক্তিযুদ্ধ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129110000 +0000" stop="20261129120000 +0000">
+    <title>নজরুল সঙ্গীতের অনুষ্ঠান: দোলনচাঁপা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129160000 +0000" stop="20261129170500 +0000">
+    <title>সংগীতানুষ্ঠান: দ্যা মিউজিক লিজেন্ডস</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261129170500 +0000" stop="20261129173000 +0000">
+    <title>পরিবেশ ও জলবায়ু বিষয়ক অনুষ্ঠান: বাঁচাও ধরিত্রী বাঁচুক প্রাণ</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130020000 +0000" stop="20261130025500 +0000">
+    <title>সরাসরি সংগীতানুষ্ঠান: আজকের সকাল</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130050500 +0000" stop="20261130053000 +0000">
+    <title>পবিত্র কোরআন শিক্ষার আসর</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130053000 +0000" stop="20261130055500 +0000">
+    <title>তথ্য ও প্রযুক্তি বিষয়ক অনুষ্ঠান: ফিউচার টেকনোলজি</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130060000 +0000" stop="20261130062000 +0000">
+    <title>তরুণ উদ্যোক্তাদের নিয়ে অনুষ্ঠান: আলোকিত তারুণ্য</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130093000 +0000" stop="20261130100000 +0000">
+    <title>জাতীয় সংসদের অধিবেশন কার্যক্রম (সরাসরি সম্প্রচার)</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130110000 +0000" stop="20261130120000 +0000">
+    <title>নজরুল সঙ্গীতের অনুষ্ঠান: দোলনচাঁপা</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130120000 +0000" stop="20261130120900 +0000">
+    <title>বাংলাদেশের বন্য প্রাণী</title>
+  </programme>
+  <programme channel="BTVNational.bd" start="20261130153000 +0000" stop="20261130155500 +0000">
+    <title>ধারাবাহিক নাটক: তবুও জীবন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128030000 +0000" stop="20261128060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128060000 +0000" stop="20261128061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128061000 +0000" stop="20261128063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128063000 +0000" stop="20261128070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128070000 +0000" stop="20261128073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128073000 +0000" stop="20261128080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128080000 +0000" stop="20261128083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128083000 +0000" stop="20261128090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128090000 +0000" stop="20261128093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128093000 +0000" stop="20261128100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128100000 +0000" stop="20261128103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128103000 +0000" stop="20261128110000 +0000">
+    <title lang="bn">সিসিমপুর</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128110000 +0000" stop="20261128113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128113000 +0000" stop="20261128120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128120000 +0000" stop="20261128123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128123000 +0000" stop="20261128130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128130000 +0000" stop="20261128133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128133000 +0000" stop="20261128140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128140000 +0000" stop="20261128143000 +0000">
+    <title lang="bn">একক নাটক</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128150000 +0000" stop="20261128160000 +0000">
+    <title lang="bn">সেলিব্রেটি পডকাস্ট শো- বিহাইন্ড দ্যা ফেম উইথ আরআরকে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128160000 +0000" stop="20261128163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128163000 +0000" stop="20261128173000 +0000">
+    <title lang="bn">টক শো: প্রাসঙ্গিক</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261128173000 +0000" stop="20261128180000 +0000">
+    <title lang="bn">উন্মোচন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129010000 +0000" stop="20261129030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129030000 +0000" stop="20261129060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129060000 +0000" stop="20261129061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129061000 +0000" stop="20261129063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129063000 +0000" stop="20261129070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129070000 +0000" stop="20261129073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129073000 +0000" stop="20261129080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129080000 +0000" stop="20261129083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129083000 +0000" stop="20261129090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129090000 +0000" stop="20261129093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129093000 +0000" stop="20261129100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129100000 +0000" stop="20261129103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129103000 +0000" stop="20261129110000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: নিনজা হাতোরি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129110000 +0000" stop="20261129113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129113000 +0000" stop="20261129120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129120000 +0000" stop="20261129123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129123000 +0000" stop="20261129130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129130000 +0000" stop="20261129133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129133000 +0000" stop="20261129140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129140000 +0000" stop="20261129143000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক: মিডল ক্লাস ফ্যামিলি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129143000 +0000" stop="20261129150000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক:বিশ্বাস বনাম সরদার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129150000 +0000" stop="20261129160000 +0000">
+    <title lang="bn">ড্রামা সিরিজ: বড়ো ভাই</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129160000 +0000" stop="20261129163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129163000 +0000" stop="20261129173000 +0000">
+    <title lang="bn">বৈঠক খানা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261129173000 +0000" stop="20261129180000 +0000">
+    <title lang="bn">বিজনেস রিপোর্ট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130010000 +0000" stop="20261130030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130030000 +0000" stop="20261130060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130060000 +0000" stop="20261130061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130061000 +0000" stop="20261130063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130063000 +0000" stop="20261130070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130070000 +0000" stop="20261130073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130073000 +0000" stop="20261130080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130080000 +0000" stop="20261130083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130083000 +0000" stop="20261130090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130090000 +0000" stop="20261130093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130093000 +0000" stop="20261130100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130100000 +0000" stop="20261130103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130103000 +0000" stop="20261130110000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: নিনজা হাতোরি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130110000 +0000" stop="20261130113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130113000 +0000" stop="20261130120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130120000 +0000" stop="20261130123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130123000 +0000" stop="20261130130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130130000 +0000" stop="20261130133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130133000 +0000" stop="20261130140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130140000 +0000" stop="20261130143000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক: মিডল ক্লাস ফ্যামিলি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130143000 +0000" stop="20261130150000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক:বিশ্বাস বনাম সরদার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130150000 +0000" stop="20261130160000 +0000">
+    <title lang="bn">ড্রামা সিরিজ: বড়ো ভাই</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130160000 +0000" stop="20261130163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130163000 +0000" stop="20261130173000 +0000">
+    <title lang="bn">একক নাটক (পূণ:প্রচার)</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261130173000 +0000" stop="20261130180000 +0000">
+    <title lang="bn">বিজনেস রিপোর্ট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201010000 +0000" stop="20261201030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201030000 +0000" stop="20261201060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201060000 +0000" stop="20261201061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201061000 +0000" stop="20261201063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201063000 +0000" stop="20261201070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201070000 +0000" stop="20261201073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201073000 +0000" stop="20261201080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201080000 +0000" stop="20261201083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201083000 +0000" stop="20261201090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201090000 +0000" stop="20261201093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201093000 +0000" stop="20261201100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201100000 +0000" stop="20261201103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201103000 +0000" stop="20261201110000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: নিনজা হাতোরি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201110000 +0000" stop="20261201113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201113000 +0000" stop="20261201120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201120000 +0000" stop="20261201123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201123000 +0000" stop="20261201130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201130000 +0000" stop="20261201133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201133000 +0000" stop="20261201140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201140000 +0000" stop="20261201143000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক: মিডল ক্লাস ফ্যামিলি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201143000 +0000" stop="20261201150000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক:বিশ্বাস বনাম সরদার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201150000 +0000" stop="20261201160000 +0000">
+    <title lang="bn">ড্রামা সিরিজ: বড়ো ভাই</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201160000 +0000" stop="20261201163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201163000 +0000" stop="20261201173000 +0000">
+    <title lang="bn">একক নাটক (পূণ:প্রচার)</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261201173000 +0000" stop="20261201180000 +0000">
+    <title lang="bn">বিজনেস রিপোর্ট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202010000 +0000" stop="20261202030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202030000 +0000" stop="20261202060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202060000 +0000" stop="20261202061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202061000 +0000" stop="20261202063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202063000 +0000" stop="20261202070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202070000 +0000" stop="20261202073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202073000 +0000" stop="20261202080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202080000 +0000" stop="20261202083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202083000 +0000" stop="20261202090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202090000 +0000" stop="20261202093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202093000 +0000" stop="20261202100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202100000 +0000" stop="20261202103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202103000 +0000" stop="20261202110000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: নিনজা হাতোরি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202110000 +0000" stop="20261202113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202113000 +0000" stop="20261202120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202120000 +0000" stop="20261202123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202123000 +0000" stop="20261202130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202130000 +0000" stop="20261202133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202133000 +0000" stop="20261202140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202140000 +0000" stop="20261202143000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক: মিডল ক্লাস ফ্যামিলি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202143000 +0000" stop="20261202150000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক:বিশ্বাস বনাম সরদার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202150000 +0000" stop="20261202160000 +0000">
+    <title lang="bn">ড্রামা সিরিজ: বড়ো ভাই</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202160000 +0000" stop="20261202163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202163000 +0000" stop="20261202173000 +0000">
+    <title lang="bn">একক নাটক (পূণ:প্রচার)</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261202173000 +0000" stop="20261202180000 +0000">
+    <title lang="bn">বিজনেস রিপোর্ট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203010000 +0000" stop="20261203030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203030000 +0000" stop="20261203060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203060000 +0000" stop="20261203061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203061000 +0000" stop="20261203063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203063000 +0000" stop="20261203070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203070000 +0000" stop="20261203073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203073000 +0000" stop="20261203080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203080000 +0000" stop="20261203083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203083000 +0000" stop="20261203090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203090000 +0000" stop="20261203093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203093000 +0000" stop="20261203100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203100000 +0000" stop="20261203103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203103000 +0000" stop="20261203110000 +0000">
+    <title lang="bn">সিসিমপুর</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203110000 +0000" stop="20261203113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203113000 +0000" stop="20261203120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203120000 +0000" stop="20261203123000 +0000">
+    <title lang="bn">নিউজ শো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203123000 +0000" stop="20261203130000 +0000">
+    <title lang="bn">বিনোদন সারাদিন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203130000 +0000" stop="20261203133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203133000 +0000" stop="20261203140000 +0000">
+    <title lang="bn">খেলার মাঠে</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203140000 +0000" stop="20261203143000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক: মিডল ক্লাস ফ্যামিলি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203143000 +0000" stop="20261203150000 +0000">
+    <title lang="bn">ধারাবাহিক নাটক:বিশ্বাস বনাম সরদার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203150000 +0000" stop="20261203160000 +0000">
+    <title lang="bn">ড্রামা সিরিজ: বড়ো ভাই</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203160000 +0000" stop="20261203163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203163000 +0000" stop="20261203173000 +0000">
+    <title lang="bn">একক নাটক (পূণ:প্রচার)</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261203173000 +0000" stop="20261203180000 +0000">
+    <title lang="bn">বিজনেস রিপোর্ট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204010000 +0000" stop="20261204030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204030000 +0000" stop="20261204060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204060000 +0000" stop="20261204061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204061000 +0000" stop="20261204063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204063000 +0000" stop="20261204070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204070000 +0000" stop="20261204073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204073000 +0000" stop="20261204080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204080000 +0000" stop="20261204083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204083000 +0000" stop="20261204090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204090000 +0000" stop="20261204093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204093000 +0000" stop="20261204100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204100000 +0000" stop="20261204103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204103000 +0000" stop="20261204110000 +0000">
+    <title lang="bn">সিসিমপুর</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204110000 +0000" stop="20261204113000 +0000">
+    <title lang="bn">দেশের সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204113000 +0000" stop="20261204120000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204120000 +0000" stop="20261204123000 +0000">
+    <title lang="bn">স্কয়ার হসপিটাল ডক্টরস্ চেম্বার</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204130000 +0000" stop="20261204133000 +0000">
+    <title lang="bn">সন্ধ্যার মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204133000 +0000" stop="20261204140000 +0000">
+    <title lang="bn">রাঁধুনী’র রান্নাঘর বাংলার সেরা ১০০ রেসিপি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204143000 +0000" stop="20261204150000 +0000">
+    <title lang="bn">রূপ কথা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204150000 +0000" stop="20261204160000 +0000">
+    <title lang="bn">সেলিব্রেটি টক শো- স্টার নাইট</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204160000 +0000" stop="20261204163000 +0000">
+    <title lang="bn">রাতের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204163000 +0000" stop="20261204173000 +0000">
+    <title lang="bn">সাপ্তাহিক নাটক</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261204173000 +0000" stop="20261204180000 +0000">
+    <title lang="bn">তোমায় গান শোনাবো</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205010000 +0000" stop="20261205030000 +0000">
+    <title lang="bn">রাঙা সকাল</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205030000 +0000" stop="20261205060000 +0000">
+    <title lang="bn">বাংলা চলচ্চিত্র</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205060000 +0000" stop="20261205061000 +0000">
+    <title lang="bn">মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205061000 +0000" stop="20261205063000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205063000 +0000" stop="20261205070000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205070000 +0000" stop="20261205073000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205073000 +0000" stop="20261205080000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205080000 +0000" stop="20261205083000 +0000">
+    <title lang="bn">দুপুরের মাছরাঙা সংবাদ</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205083000 +0000" stop="20261205090000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: মোটু পাতলু</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205090000 +0000" stop="20261205093000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: শিবা</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205093000 +0000" stop="20261205100000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: কিমন</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205100000 +0000" stop="20261205103000 +0000">
+    <title lang="bn">কার্টুন সিরিজ: চিকু আর বান্টি</title>
+  </programme>
+  <programme channel="MaasrangaTV.bd" start="20261205103000 +0000" stop="20261205110000 +0000">
+    <title lang="bn">সিসিমপুর</title>
   </programme>
 </tv>
