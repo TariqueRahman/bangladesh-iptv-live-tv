@@ -3,10 +3,9 @@
 # Every channel entry decoded at least 15 seconds of moving video. All entries are verified.
 # Bangladesh entries include broadcaster and distributor URLs plus alternate feeds. Playback was tested without signing in.
 # TV guide schedule coverage varies by channel.
-# Playback verified: 31.20 seconds, 780 decoded frames. Alternate HLS with the provider referer.
+# BTV News HD verified on 2026-11-28 with the direct HLS URL and default HTTP headers.
 #EXTINF:-1 tvg-id="BTVNews.bd" tvg-name="BTV News HD" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1735648543857_Poster.jpg" group-title="Bangladesh - News",BTV News HD
-#EXTVLCOPT:http-referrer=https://ashtv.com.bd/
-https://ashtv.com.bd/server/iptv/btv-news.m3u8|Referer="https://ashtv.com.bd/"
+https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 # Playback verified: 15.60 seconds, 390 decoded frames. Source: https://web.aynaott.com/en/live-tvs/atn-news
 #EXTINF:-1 tvg-id="ATNNews.bd" tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png" group-title="Bangladesh - News",ATN News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
