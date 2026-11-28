@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/Sou
 
 If schedules do not appear automatically, open **Add EPG Source** in TubPlayer and add the XMLTV sources you want to use.
 
+- [Supplemental Bangladesh guide](https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml) for ATN Bangla, Banglavision, Channel i, and RTV. This is a snapshot. The last listings end November 28 for RTV, November 30 for Channel i, and December 4 for ATN Bangla and Banglavision, in U.S. Eastern time.
 - [Bangladesh and selected international channels](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml)
 - [India guide 1](https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz)
 - [India guide 4](https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz)
