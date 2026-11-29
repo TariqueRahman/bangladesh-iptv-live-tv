@@ -1,5 +1,5 @@
 # bangladesh-iptv-live-tv
-Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. The playlist contains 142 playback-tested channels, including 37 from Bangladesh and 11 Bangladeshi news channels. Entries include channel logos and are grouped by region and category.
+Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. The playlist contains 143 playback-tested channels, including 38 from Bangladesh and 11 Bangladeshi news channels. Entries include channel logos and are grouped by region and category.
 
 ## Add the playlist in TubPlayer
 
