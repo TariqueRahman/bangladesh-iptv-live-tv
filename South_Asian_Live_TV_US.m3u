@@ -36,9 +36,9 @@ https://tvsen6.aynaott.com/xdfhdjhfjjxxdxfjfgj/index.m3u8
 # FFmpeg decoded 16.00 seconds of video.
 #EXTINF:-1 tvg-id="TSports.bd" tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" group-title="Bangladesh - Sports",T Sports HD
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
-# FFmpeg decoded 45.00 seconds of video. Lower-bandwidth BTV National feed.
-#EXTINF:-1 tvg-id="BTVNational.bd" tvg-name="BTV National (360p)" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png" group-title="Bangladesh - General & Entertainment",BTV National (360p)
-https://nkafmbewiff.gpcdn.net/tile_2/360p.m3u8
+# FFmpeg decoded 75.00 seconds of video from the original BTV National playlist.
+#EXTINF:-1 tvg-id="BTVNational.bd" tvg-name="BTV National HD" tvg-logo="https://d38ll44lbmt52p.cloudfront.net/cms/channel_poster/1677040358634_BTVogo.png" group-title="Bangladesh - General & Entertainment",BTV National HD
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 # FFmpeg decoded 16.00 seconds of video.
 #EXTINF:-1 tvg-id="BTVChattogram.bd" tvg-name="BTV Chattogram" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-chattogram.png" group-title="Bangladesh - General & Entertainment",BTV Chattogram
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
