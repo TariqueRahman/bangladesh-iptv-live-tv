@@ -12,7 +12,7 @@ Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BT
 https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/refs/heads/main/South_Asian_Live_TV_US.m3u
 ```
 
-**BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
+**BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National HD is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
 
 If you already added the playlist, refresh it in TubPlayer to load the repaired streams.
 
@@ -29,7 +29,7 @@ On November 28, 2026, the linked guide sources had upcoming listings for 79 play
 
 ## Playback checks
 
-On December 11, 2026, FFmpeg decoded at least 15 seconds of video for every listed stream using default HTTP headers. Updated feeds passed two checks. BTV National now uses a lower-bandwidth 360p feed, which passed a 45-second check. BTV News HD passed a 75-second check with some H.264 decoder warnings. Playback on your TV can vary by connection. BTV also has an [official web player](https://www.btvlive.gov.bd/).
+On December 11, 2026, FFmpeg decoded at least 15 seconds of video for every listed stream using default HTTP headers. Updated feeds passed two checks. BTV National HD uses the original adaptive feed, which passed a 75-second check. BTV News HD passed a 75-second check with some H.264 decoder warnings. Playback on your TV can vary by connection. BTV also has an [official web player](https://www.btvlive.gov.bd/).
 
 The playlist has five sports channels and four kids channels across all regions. T Sports HD passed on a replacement feed. Duronto TV is currently unavailable in the playlist.
 
