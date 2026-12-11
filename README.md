@@ -9,7 +9,7 @@ Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BT
 4. Once the playlist loads, open **Live TV** and choose a channel group.
 
 ```text
-https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/South_Asian_Live_TV_US.m3u
+https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/refs/heads/main/South_Asian_Live_TV_US.m3u
 ```
 
 **BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
