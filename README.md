@@ -1,5 +1,5 @@
 # bangladesh-iptv-live-tv
-Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. The playlist contains 143 playback-tested channels, including 38 from Bangladesh and 11 Bangladeshi news channels. Entries include channel logos and are grouped by region and category.
+Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BTV News, T Sports, and Bengali and Hindi channels. The playlist contains 130 playback-tested channels, including 33 from Bangladesh and 10 Bangladeshi news channels. Entries include channel logos and are grouped by region and category.
 
 ## Add the playlist in TubPlayer
 
@@ -12,15 +12,15 @@ Bangladesh IPTV playlist for TubPlayer on Android TV, featuring BTV National, BT
 https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/South_Asian_Live_TV_US.m3u
 ```
 
-**BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National HD is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
+**BTV News HD** and **ATN News** are in **Bangladesh - News**. BTV National is in **Bangladesh - General & Entertainment**. T Sports HD is in **Bangladesh - Sports**.
 
-If you already added the playlist, refresh it in TubPlayer to pick up the new lineup and the BTV News HD fix. The playlist URL stays the same.
+If you already added the playlist, refresh it in TubPlayer to load the repaired streams.
 
 ## Optional TV guide
 
 If schedules do not appear automatically, open **Add EPG Source** in TubPlayer and add the XMLTV sources you want to use.
 
-- [Supplemental Bangladesh guide](https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml) for ATN Bangla, Banglavision, BTV National HD, Channel i, Maasranga TV, and RTV. This is a snapshot with listings ending between November 28 and December 5, 2026, depending on the channel. Times are based on U.S. Eastern time for those end dates.
+- [Supplemental Bangladesh guide](https://raw.githubusercontent.com/TariqueRahman/bangladesh-iptv-live-tv/main/bangladesh-epg.xml) for ATN Bangla, Banglavision, BTV National, Channel i, Maasranga TV, and RTV. This is a snapshot with listings ending between November 28 and December 5, 2026, depending on the channel. Times are based on U.S. Eastern time for those end dates.
 - [Bangladesh and selected international channels](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml)
 - [India guide 1](https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz)
 - [India guide 4](https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz)
@@ -29,9 +29,9 @@ On November 28, 2026, the linked guide sources had upcoming listings for 79 play
 
 ## Playback checks
 
-Streams were tested from a U.S. connection. Each new channel passed at least 15 seconds of video playback without custom HTTP headers. BTV News HD passed on the replacement stream URL. The checks used FFmpeg, so your TV may behave differently. The [official BTV News web player](https://www.btvlive.gov.bd/channel/BTV-News) is also available.
+On December 11, 2026, FFmpeg decoded at least 15 seconds of video for every listed stream using default HTTP headers. Updated feeds passed two checks. BTV National now uses a lower-bandwidth 360p feed, which passed a 45-second check. BTV News HD passed a 75-second check with some H.264 decoder warnings. Playback on your TV can vary by connection. BTV also has an [official web player](https://www.btvlive.gov.bd/).
 
-The playlist has five sports channels and five kids channels across all regions. T Sports HD and Duronto TV are the Bangladeshi entries in those groups.
+The playlist has five sports channels and four kids channels across all regions. T Sports HD passed on a replacement feed. Duronto TV is currently unavailable in the playlist.
 
 ## Copyright and rights inquiries
 
